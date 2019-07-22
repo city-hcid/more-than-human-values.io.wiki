@@ -18,7 +18,7 @@ Here are some relevant links:
 [Artists rethinking the blockchain](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Artists_Rethinking_The_Blockchain.pdf)<br/>
 [Making the blockchain civic](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Making_the_blockchain_civic.pdf)<br/>
 
-## Readings on Values/Value and blockchain
+### Readings on Values/Value and blockchain
 
 [Blockchain and value systems in the sharing economy](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Blockchain-and-value-systems-in-the-sharing-economy.pdf)<br/>
 
