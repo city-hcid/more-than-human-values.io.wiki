@@ -18,3 +18,6 @@ Here are some relevant links:
 
 ## Related Projects
 [P2P models](https://p2pmodels.eu/about/)
+
+## Events
+[Green Thoughts in a Green Shade](https://www.omvedgardens.com/events/green-thoughts-in-a-green-shade/)
