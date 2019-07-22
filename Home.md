@@ -20,6 +20,7 @@ Here are some relevant links:
 ### Readings on Commons and blockchain
 [Decentralized Sustainability](https://medium.com/@daviddao/decentralized-sustainability-9a53223d3001)<br/>
 [When Ostrom Meets Blockchain, Exploring the Potentials of Blockchain for Commons Governance](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/When_Ostrom_Meets_Blockchain_Exploring_t-1.pdf)<br/>
+[Can the Blockchain facillitate Commons Governance?](https://www.slideshare.net/samer_hassan/2018-07-open-coop-2018-crypto-ostrom-111827273)
 
 ### Readings on Values/Value and blockchain
 
@@ -27,9 +28,13 @@ Here are some relevant links:
 [Designing through value constellations](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Speed_Maxwell_I_ACM_2015_Design_through_Value_Constellations.pdf)<br/>
 [Adding value with blockchain: an explorative study in the charity retail sector](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/2018ISPIMblockchain-RiP-finalshort.pdf)<br/>
 [Creating Value Together: The Emerging Design Space of Peer-to-Peer Currency and Exchange](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p1500-carroll.pdf)<br/>
+[New Value Transactions: Understanding and Designing for Distributed Autonomous Organisations](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p352-nissen.pdf)<br/>
 
 ## Related Projects
 [P2P models](https://p2pmodels.eu/about/)
+[Regen network](https://www.cryptoninjas.net/2018/05/10/regen-network-using-blockchain-to-regenerate-earths-ecological-systems/)
+[GainForest](https://gainforest.org/#/)
+[Co-designing with More-than-Human Communities](http://www.ccri.ac.uk/conversationcommunities/)
 
 ## Events
 [Green Thoughts in a Green Shade](https://www.omvedgardens.com/events/green-thoughts-in-a-green-shade/)<br/>
