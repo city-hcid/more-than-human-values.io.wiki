@@ -16,7 +16,7 @@ Here are some relevant links:
 ## Readings
 [Decentralized Sustainability](https://medium.com/@daviddao/decentralized-sustainability-9a53223d3001)<br/>
 [Artists Rethinking The Blockchain](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Artists_Rethinking_The_Blockchain.pdf)<br/>
-[Making the blockchain civic](files/readings/Making_the_blockchain_civic.pdf)
+[Making the blockchain civic](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Making_the_blockchain_civic.pdf)
 
 ## Related Projects
 [P2P models](https://p2pmodels.eu/about/)
