@@ -23,13 +23,16 @@ Here are some relevant links:
 [Can the Blockchain facillitate Commons Governance?](https://www.slideshare.net/samer_hassan/2018-07-open-coop-2018-crypto-ostrom-111827273)
 
 ### Readings on Values/Value and blockchain
-
 [Blockchain and value systems in the sharing economy](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Blockchain-and-value-systems-in-the-sharing-economy.pdf)<br/>
 [Designing through value constellations](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Speed_Maxwell_I_ACM_2015_Design_through_Value_Constellations.pdf)<br/>
 [Adding value with blockchain: an explorative study in the charity retail sector](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/2018ISPIMblockchain-RiP-finalshort.pdf)<br/>
 [Creating Value Together: The Emerging Design Space of Peer-to-Peer Currency and Exchange](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p1500-carroll.pdf)<br/>
 [New Value Transactions: Understanding and Designing for Distributed Autonomous Organisations](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p352-nissen.pdf)<br/>
 
+### Readings on Sustainability and blockchain
+[Implicate Intersections: The Global Weirding](https://medium.com/regen-network/implicate-intersections-the-global-weirding-531582d4e6c5)<br/>
+
+https://medium.com/regen-network/implicate-intersections-the-global-weirding-531582d4e6c5
 ## Related Projects
 [P2P models](https://p2pmodels.eu/about/)<br/>
 [Regen network](https://www.cryptoninjas.net/2018/05/10/regen-network-using-blockchain-to-regenerate-earths-ecological-systems/)<br/>
