@@ -14,9 +14,12 @@ Here are some relevant links:
 [Original Proposal](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/project-admin/NE20.docx?raw=true)
 
 ## Readings
-[Decentralized Sustainability](https://medium.com/@daviddao/decentralized-sustainability-9a53223d3001)<br/>
 [Artists rethinking the blockchain](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Artists_Rethinking_The_Blockchain.pdf)<br/>
 [Making the blockchain civic](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Making_the_blockchain_civic.pdf)<br/>
+
+### Readings on Commons and blockchain
+[Decentralized Sustainability](https://medium.com/@daviddao/decentralized-sustainability-9a53223d3001)<br/>
+[Decentralized Sustainability](https://medium.com/@daviddao/decentralized-sustainability-9a53223d3001)<br/>
 
 ### Readings on Values/Value and blockchain
 
