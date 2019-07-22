@@ -31,10 +31,10 @@ Here are some relevant links:
 [New Value Transactions: Understanding and Designing for Distributed Autonomous Organisations](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p352-nissen.pdf)<br/>
 
 ## Related Projects
-[P2P models](https://p2pmodels.eu/about/)
-[Regen network](https://www.cryptoninjas.net/2018/05/10/regen-network-using-blockchain-to-regenerate-earths-ecological-systems/)
-[GainForest](https://gainforest.org/#/)
-[Co-designing with More-than-Human Communities](http://www.ccri.ac.uk/conversationcommunities/)
+[P2P models](https://p2pmodels.eu/about/)<br/>
+[Regen network](https://www.cryptoninjas.net/2018/05/10/regen-network-using-blockchain-to-regenerate-earths-ecological-systems/)<br/>
+[GainForest](https://gainforest.org/#/)<br/>
+[Co-designing with More-than-Human Communities](http://www.ccri.ac.uk/conversationcommunities/)<br/>
 
 ## Events
 [Green Thoughts in a Green Shade](https://www.omvedgardens.com/events/green-thoughts-in-a-green-shade/)<br/>
