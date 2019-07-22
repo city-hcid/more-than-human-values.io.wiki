@@ -26,6 +26,7 @@ Here are some relevant links:
 [Blockchain and value systems in the sharing economy](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Blockchain-and-value-systems-in-the-sharing-economy.pdf)<br/>
 [Designing through value constellations](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/Speed_Maxwell_I_ACM_2015_Design_through_Value_Constellations.pdf)<br/>
 [Adding value with blockchain: an explorative study in the charity retail sector](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/2018ISPIMblockchain-RiP-finalshort.pdf)<br/>
+[Creating Value Together: The Emerging Design Space of Peer-to-Peer Currency and Exchange](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p1500-carroll.pdf)<br/>
 
 ## Related Projects
 [P2P models](https://p2pmodels.eu/about/)
