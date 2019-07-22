@@ -22,4 +22,5 @@ Here are some relevant links:
 [P2P models](https://p2pmodels.eu/about/)
 
 ## Events
-[Green Thoughts in a Green Shade](https://www.omvedgardens.com/events/green-thoughts-in-a-green-shade/)
+[Green Thoughts in a Green Shade](https://www.omvedgardens.com/events/green-thoughts-in-a-green-shade/)<br/>
+[After Progress - Decolonial Alternatives](https://www.eventbrite.com/e/after-progress-decolonial-alternatives-registration-65532277807)
