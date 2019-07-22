@@ -19,7 +19,7 @@ Here are some relevant links:
 
 ### Readings on Commons and blockchain
 [Decentralized Sustainability](https://medium.com/@daviddao/decentralized-sustainability-9a53223d3001)<br/>
-[Decentralized Sustainability](https://medium.com/@daviddao/decentralized-sustainability-9a53223d3001)<br/>
+[When Ostrom Meets Blockchain, Exploring the Potentials of Blockchain for Commons Governance](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/When_Ostrom_Meets_Blockchain_Exploring_t-1.pdf)<br/>
 
 ### Readings on Values/Value and blockchain
 
