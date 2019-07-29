@@ -18,7 +18,7 @@ Here are some relevant links:
 [Regen network](https://www.cryptoninjas.net/2018/05/10/regen-network-using-blockchain-to-regenerate-earths-ecological-systems/)<br/>
 [GainForest](https://gainforest.org/#/)<br/>
 [Co-designing with More-than-Human Communities](http://www.ccri.ac.uk/conversationcommunities/)<br/>
-
+[Blockexchange toolkit](http://blockexchange.designinformatics.org/about-blockexchange/)<br/>
 ## Events
 [Green Thoughts in a Green Shade](https://www.omvedgardens.com/events/green-thoughts-in-a-green-shade/)<br/>
 [After Progress - Decolonial Alternatives](https://www.eventbrite.com/e/after-progress-decolonial-alternatives-registration-65532277807)
