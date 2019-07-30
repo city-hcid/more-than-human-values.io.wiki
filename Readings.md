@@ -14,6 +14,9 @@
 [Creating Value Together: The Emerging Design Space of Peer-to-Peer Currency and Exchange](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p1500-carroll.pdf)<br/>
 [New Value Transactions: Understanding and Designing for Distributed Autonomous Organisations](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p352-nissen.pdf)<br/>
 
+## Readings on Values/Value and Ecosystem services/Nature
+[
+
 ## Readings on Food justice/Sustainability and blockchain
 [Implicate Intersections: The Global Weirding](https://medium.com/regen-network/implicate-intersections-the-global-weirding-531582d4e6c5)<br/>
 [Carbon farming isn’t worth it for farmers. Two blockchain companies want to change that](https://newfoodeconomy.org/carbon-farming-blockchain-climate-change-regenerative-agriculture/amp/?__twitter_impression=true)<br/>
