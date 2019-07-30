@@ -15,7 +15,7 @@
 [New Value Transactions: Understanding and Designing for Distributed Autonomous Organisations](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/p352-nissen.pdf)<br/>
 
 ## Readings on Values/Value and Ecosystem services/Nature
-[
+[Conceptualising cultural ecosystem services: A novel framework for research and critical engagement](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/1-s2.0-S2212041616303138-main.pdf)<br/>
 
 ## Readings on Food justice/Sustainability and blockchain
 [Implicate Intersections: The Global Weirding](https://medium.com/regen-network/implicate-intersections-the-global-weirding-531582d4e6c5)<br/>
