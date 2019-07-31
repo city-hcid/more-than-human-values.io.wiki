@@ -18,6 +18,9 @@
 [Conceptualising cultural ecosystem services: A novel framework for research and critical engagement](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/1-s2.0-S2212041616303138-main.pdf)<br/>
 [A new valuation school: Integrating diverse values of nature in resource and land use decisions](https://github.com/city-hcid/more-than-human-values.io/blob/master/files/readings/1-s2.0-S221204161630479X-main.pdf)<br/>
 
+## Readings on biocultural commons
+[Valuing the commons by cooperatively sharing the gifts of life](https://medium.com/age-of-awareness/valuing-the-commons-by-cooperatively-sharing-the-gifts-of-life-afb4eb5ec3ff)<br/>
+
 ## Readings on Food justice/Sustainability and blockchain
 [Implicate Intersections: The Global Weirding](https://medium.com/regen-network/implicate-intersections-the-global-weirding-531582d4e6c5)<br/>
 [Carbon farming isn’t worth it for farmers. Two blockchain companies want to change that](https://newfoodeconomy.org/carbon-farming-blockchain-climate-change-regenerative-agriculture/amp/?__twitter_impression=true)<br/>
