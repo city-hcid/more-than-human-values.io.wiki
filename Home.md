@@ -19,6 +19,8 @@ Here are some relevant links:
 [GainForest](https://gainforest.org/#/)<br/>
 [Co-designing with More-than-Human Communities](http://www.ccri.ac.uk/conversationcommunities/)<br/>
 [Blockexchange toolkit](http://blockexchange.designinformatics.org/)<br/>
+[SeedChain](https://spark.adobe.com/page/3LARtBWCb5Z7z/)<br/>
+
 ## Events
 [Green Thoughts in a Green Shade](https://www.omvedgardens.com/events/green-thoughts-in-a-green-shade/)<br/>
 [After Progress - Decolonial Alternatives](https://www.eventbrite.com/e/after-progress-decolonial-alternatives-registration-65532277807)
