@@ -25,5 +25,6 @@
 [Implicate Intersections: The Global Weirding](https://medium.com/regen-network/implicate-intersections-the-global-weirding-531582d4e6c5)<br/>
 [Carbon farming isn’t worth it for farmers. Two blockchain companies want to change that](https://newfoodeconomy.org/carbon-farming-blockchain-climate-change-regenerative-agriculture/amp/?__twitter_impression=true)<br/>
 [Regenerating the Planet with Blockchain](https://medium.com/regen-network/regenerating-the-planet-with-blockchain-d75841505447)<br/>
+[Liverpool aims to become first climate-positive city with Poseidon blockchain](https://www.blockchaintechnology-news.com/2018/07/23/liverpool-aims-to-become-first-climate-positive-city-with-poseidon-blockchain-project/)<br/>
 
 ## Readings on methods/tools for civic engagement with blockchain
