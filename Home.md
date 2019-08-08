@@ -20,6 +20,7 @@ Here are some relevant links:
 [Co-designing with More-than-Human Communities](http://www.ccri.ac.uk/conversationcommunities/)<br/>
 [Blockexchange toolkit](http://blockexchange.designinformatics.org/)<br/>
 [SeedChain](https://spark.adobe.com/page/3LARtBWCb5Z7z/)<br/>
+[Giveth](https://medium.com/giveth/introducing-the-commons-stack-scalable-infrastructure-for-community-collaboration-6886eb97413e)<br/>
 
 ## Events
 [Green Thoughts in a Green Shade](https://www.omvedgardens.com/events/green-thoughts-in-a-green-shade/)<br/>
